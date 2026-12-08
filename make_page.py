@@ -51,14 +51,14 @@ T = {
         "suomeksi, englanniksi tai molemmilla.",
         gievra_links=["Kotisivu", "Kokeile selaimessa", "Lataa Androidille", "Lähdekoodi", "🗺️ Lataa offline-kartat"],
         satni_what="Pohjoissaame–suomi–norja-sanakirja ja taivutin · Linux, Windows, Android ja selain",
-        satni_status="Julkaistu · Google Play ja GitHub · 1.1.0",
-        satni_desc="Versio 1.1.0 julkaistiin 26.11.2026 Google Playssa ja GitHubissa. Verkkoversio toimii selaimessa "
+        satni_status="Julkaistu · Google Play ja GitHub · 1.4.0",
+        satni_desc="Versio 1.4.0 julkaistiin 8.12.2026 Google Playssa ja GitHubissa. Verkkoversio toimii selaimessa "
         "ilman asennusta.",
         satni_feats=[
             "noin 80 000 pohjoissaamen sanaa, joista noin 74 000 täysin taivutustauluin",
             "haku taivutetulla muodolla (<i>dagan</i> → <i>dahkat</i>) tai suomeksi ja norjaksi",
             "astevaihtelu väreillä, ääntäminen puhesynteesillä, historia ja suosikit",
-            "sanastot aiheittain äänineen (Biret, Máhtte ja Sunná), kuunteluharjoitus ja sanapeli",
+            "sanastot aiheittain äänineen (Biret, Máhtte ja Sunná), kuunteluharjoitus ja pelejä (muistipeli, päivän arvoitus)",
             "Androidissa kokeellinen kuvahaku: napauta kuvan saamenkielistä sanaa",
             "toimii ilman verkkoa; kielitieto GiellaLT:ltä, Divvunilta ja Giellateknolta",
         ],
@@ -129,14 +129,14 @@ T = {
         "øvelser på finsk, engelsk eller begge.",
         gievra_links=["Hjemmeside", "Prøv i nettleseren", "Last ned for Android", "Kildekode", "🗺️ Last ned offline-kart"],
         satni_what="Nordsamisk–finsk–norsk ordbok og bøyingsverktøy · Linux, Windows, Android og nettleser",
-        satni_status="Utgitt · Google Play og GitHub · 1.1.0",
-        satni_desc="Versjon 1.1.0 ble utgitt 26.11.2026 på Google Play og GitHub. Nettversjonen virker i nettleseren "
+        satni_status="Utgitt · Google Play og GitHub · 1.4.0",
+        satni_desc="Versjon 1.4.0 ble utgitt 8.12.2026 på Google Play og GitHub. Nettversjonen virker i nettleseren "
         "uten installasjon.",
         satni_feats=[
             "rundt 80 000 nordsamiske ord, rundt 74 000 av dem med fullstendige bøyingstabeller",
             "søk med en bøyd form (<i>dagan</i> → <i>dahkat</i>) eller på finsk og norsk",
             "stadieveksling i farger, uttale med talesyntese, historikk og favoritter",
-            "ordlister etter tema med lyd (Biret, Máhtte og Sunná) og ordspill",
+            "ordlister etter tema med lyd (Biret, Máhtte og Sunná), lytteøving og spill (memory, dagens gåte)",
             "eksperimentelt bildesøk på Android: trykk på et samisk ord i bildet",
             "virker uten nett; språkdata fra GiellaLT, Divvun og Giellatekno",
         ],
@@ -209,13 +209,13 @@ T = {
         "hárjehusaid namat suomagillii, eŋgelasgillii dahje goappašagain.",
         gievra_links=["Ruoktosiidu", "Geahččal neahttalohkkis", "Viečča Androidii", "Gáldokoda", "🗺️ Viečča kárttaid fierpmehis geavahussii"],
         satni_what="Davvisámegiel sátnegirji suomagillii ja dárogillii, sojahanreaidu · Linux, Windows, Android ja neahttalohkki",
-        satni_status="Almmuhuvvon · Google Play ja GitHub · 1.1.0",
-        satni_desc="Veršuvdna 1.1.0 almmuhuvvui 26.11.2026. Neahttaveršuvdna doaibmá neahttalohkkis.",
+        satni_status="Almmuhuvvon · Google Play ja GitHub · 1.4.0",
+        satni_desc="Veršuvdna 1.4.0 almmuhuvvui 8.12.2026. Neahttaveršuvdna doaibmá neahttalohkkis.",
         satni_feats=[
             "sullii 80 000 davvisámegiel sáni, main sullii 74 000 sánis leat ollislaš sojahantabeallat",
             "ohcan sojahuvvon hámiin (<i>dagan</i> → <i>dahkat</i>) dahje suomagillii ja dárogillii",
             "ceahkkemolsašupmi ivnniiguin, hupman hállansyntesain, historjá ja favorihtat",
-            "sátnelisttut fáttáid mielde jienaiguin (Biret, Máhtte ja Sunná), guldalanhárjehus ja sátnespeallu",
+            "sátnelisttut fáttáid mielde jienaiguin (Biret, Máhtte ja Sunná), guldalanhárjehus ja spealut",
             "Androidas geahččaleaddji govvaohcan",
             "doaibmá neahta haga; gielladieđut GiellaLT:s, Divvunis ja Giellateknos",
         ],
@@ -288,14 +288,14 @@ T = {
         "names in Finnish, English or both.",
         gievra_links=["Home page", "Try in your browser", "Download for Android", "Source code", "🗺️ Download offline maps"],
         satni_what="North Sámi–Finnish–Norwegian dictionary and inflection tool · Linux, Windows, Android and browser",
-        satni_status="Released · Google Play and GitHub · 1.1.0",
-        satni_desc="Version 1.1.0 was released on 26 November 2026 on Google Play and GitHub. The web version runs in "
+        satni_status="Released · Google Play and GitHub · 1.4.0",
+        satni_desc="Version 1.4.0 was released on 8 December 2026 on Google Play and GitHub. The web version runs in "
         "your browser with nothing to install.",
         satni_feats=[
             "about 80,000 North Sámi words, about 74,000 of them with full inflection tables",
             "search with an inflected form (<i>dagan</i> → <i>dahkat</i>) or in Finnish and Norwegian",
             "consonant gradation in colour, pronunciation with speech synthesis, history and favourites",
-            "word lists by topic with audio (Biret, Máhtte and Sunná) and a word game",
+            "word lists by topic with audio (Biret, Máhtte and Sunná), listening practice and games (memory, a daily puzzle)",
             "experimental photo search on Android: tap a Sámi word in the picture",
             "works offline; language data from GiellaLT, Divvun and Giellatekno",
         ],
