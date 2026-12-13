@@ -408,10 +408,10 @@ def block(code, t):
   <h2>{t['apps']}</h2>
   <div class="apps">
 {app(t, 'gievra', 'img/gievra.png', t['icon_alt'][0], 'new', [
-        'https://sombyduodji.github.io/gievra/' + ('en/' if code == 'en' else ''),
-        'https://sombyduodji.github.io/gievra/app/' + ('?lang=en' if code == 'en' else ''), GIEVRA_APK,
+        'https://gievra.somby.fi/' + ('en/' if code == 'en' else ''),
+        'https://gievra.somby.fi/app/' + ('?lang=en' if code == 'en' else ''), GIEVRA_APK,
         'https://github.com/sombyduodji/gievra',
-        'https://sombyduodji.github.io/gievra/' + ('en/' if code == 'en' else '') + '#maphaku'])}
+        'https://gievra.somby.fi/' + ('en/' if code == 'en' else '') + '#maphaku'])}
 {app(t, 'satni', 'img/satni-fst.svg', t['icon_alt'][1], 'new', [
         'https://satni.somby.fi/', 'https://play.google.com/store/apps/details?id=fi.somby.satnifst',
         'https://github.com/sombyduodji/satni-fst/releases/latest',
