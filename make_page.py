@@ -51,8 +51,8 @@ T = {
         "suomeksi, englanniksi tai molemmilla.",
         gievra_links=["Kotisivu", "Kokeile selaimessa", "Lataa Androidille", "Lähdekoodi", "🗺️ Lataa offline-kartat"],
         satni_what="Pohjoissaame–suomi–norja-sanakirja ja taivutin · Linux, Windows, Android ja selain",
-        satni_status="Julkaistu · Google Play ja GitHub · 1.6.1",
-        satni_desc="Versio 1.6.1 julkaistiin 23.12.2026 Google Playssa ja GitHubissa. Verkkoversio toimii selaimessa "
+        satni_status="Julkaistu · Google Play ja GitHub · 1.6.2",
+        satni_desc="Versio 1.6.2 julkaistiin 24.12.2026 Google Playssa ja GitHubissa. Verkkoversio toimii selaimessa "
         "ilman asennusta osoitteessa satni.somby.fi.",
         satni_feats=[
             "noin 80 000 pohjoissaamen sanaa, joista noin 74 000 täysin taivutustauluin",
@@ -131,8 +131,8 @@ T = {
         "øvelser på finsk, engelsk eller begge.",
         gievra_links=["Hjemmeside", "Prøv i nettleseren", "Last ned for Android", "Kildekode", "🗺️ Last ned offline-kart"],
         satni_what="Nordsamisk–finsk–norsk ordbok og bøyingsverktøy · Linux, Windows, Android og nettleser",
-        satni_status="Utgitt · Google Play og GitHub · 1.6.1",
-        satni_desc="Versjon 1.6.1 ble utgitt 23.12.2026 på Google Play og GitHub. Nettversjonen virker i nettleseren "
+        satni_status="Utgitt · Google Play og GitHub · 1.6.2",
+        satni_desc="Versjon 1.6.2 ble utgitt 24.12.2026 på Google Play og GitHub. Nettversjonen virker i nettleseren "
         "uten installasjon på adressen satni.somby.fi.",
         satni_feats=[
             "rundt 80 000 nordsamiske ord, rundt 74 000 av dem med fullstendige bøyingstabeller",
@@ -213,8 +213,8 @@ T = {
         "hárjehusaid namat suomagillii, eŋgelasgillii dahje goappašagain.",
         gievra_links=["Ruoktosiidu", "Geahččal neahttalohkkis", "Viečča Androidii", "Gáldokoda", "🗺️ Viečča kárttaid fierpmehis geavahussii"],
         satni_what="Davvisámegiel sátnegirji suomagillii ja dárogillii, sojahanreaidu · Linux, Windows, Android ja neahttalohkki",
-        satni_status="Almmuhuvvon · Google Play ja GitHub · 1.6.1",
-        satni_desc="Veršuvdna 1.6.1 almmuhuvvui 23.12.2026. Neahttaveršuvdna doaibmá neahttalohkkis: satni.somby.fi.",
+        satni_status="Almmuhuvvon · Google Play ja GitHub · 1.6.2",
+        satni_desc="Veršuvdna 1.6.2 almmuhuvvui 24.12.2026. Neahttaveršuvdna doaibmá neahttalohkkis: satni.somby.fi.",
         satni_feats=[
             "sullii 80 000 davvisámegiel sáni, main sullii 74 000 sánis leat ollislaš sojahantabeallat",
             "ohcan sojahuvvon hámiin (<i>dagan</i> → <i>dahkat</i>) dahje suomagillii ja dárogillii",
@@ -293,8 +293,8 @@ T = {
         "names in Finnish, English or both.",
         gievra_links=["Home page", "Try in your browser", "Download for Android", "Source code", "🗺️ Download offline maps"],
         satni_what="North Sámi–Finnish–Norwegian dictionary and inflection tool · Linux, Windows, Android and browser",
-        satni_status="Released · Google Play and GitHub · 1.6.1",
-        satni_desc="Version 1.6.1 was released on 23 December 2026 on Google Play and GitHub. The web version runs in "
+        satni_status="Released · Google Play and GitHub · 1.6.2",
+        satni_desc="Version 1.6.2 was released on 24 December 2026 on Google Play and GitHub. The web version runs in "
         "your browser with nothing to install, at satni.somby.fi.",
         satni_feats=[
             "about 80,000 North Sámi words, about 74,000 of them with full inflection tables",
