@@ -45,9 +45,34 @@ T = {
             "sykevyö Bluetoothilla (Polar H10 ym.): syke treenin ja palautuksen aikana, sykekäyrä, sykealueet ja kalorit; myös kellon sykekäyrä Health Connectista",
             "palautusajastin, tilastot (viikko–vuosi), ennätykset ja liikeohjeet animaatioineen; kehonpainon seuranta",
             "juoksulle oma kehitysnäkymä: vauhti, kilometrit, kevyiden lenkkien kehitys ja ennätykset",
-            "uutta 0.6.8: uusi ulkoasu alapalkilla, treeni jatkuu taustalla kesken lenkin, kalorit renkaana (aktiiviset ja kokonaiskulutus; kävely vauhdista), vammatila keventää ja korvaa liikkeet; lisäksi tämä tai tuo -liikkeet, jako kuvana, ohjelmapohjat (<code>.gmd</code>) ja tuonti FitNotesista",
-            "uutta 0.6.9: valinnaiset Palautuminen- ja Uni-kortit (yösyke, HRV, hengitys, happi, lämpö, uni ja kuormitus omaan tasoon verrattuna vihreänä, keltaisena tai punaisena), kehitys tilastoissa, juoksuvauhdin kehitystavoitteet, hex bar ja liikekohtainen tanko",
-            "uutta 0.7.9.1: saamenkielisten tekstien korjauksia; 0.7.9: Liikuntapaikat-kartta (kuntosalit, kentät, uimapaikat, laavut) sekä Suomen ladut ja reitit, Suomessa myös ilman ladattua karttaa; 0.7.8: lihaskartta viikon kuormasta, kuntosalit ja ulkokuntosalit reittikartalla; 0.7.7.3: selkeä ilmoitus vioittuneesta FitNotes-tiedostosta; 0.7.7.2: turvallisempi FitNotes-tuonti; 0.7.7.1: yli puolenyön jatkuva salitreeni näkyy salipaneelissa Jatka-rivinä; 0.7.7: Seuraava treeni -kortin Aloita aloittaa päivän suoraan, salipaneelin ALOITA UUSI ei sekoita keskeneräiseen treeniin; 0.7.6.3: keston muokkaus ei siirrä matkalla tehdyn treenin aloitusaikaa; 0.7.6.2: matkalla tehdyn treenin aloitusaika pysyy oikeana kellojen siirtoyönä; 0.7.6.1: tauon kuvake isompi kalenterissa; 0.7.6: treeni muistaa aikavyöhykkeen matkoilla, päällekkäinen tauko kysyy ensin; 0.7.5.9: Health Connect -painike oikealla paikallaan; 0.7.5.8: tilastojen kalenteri päivittyy heti; 0.7.5.7: tilastoissa viimeiset 30 päivää; 0.7.5.6: taukojen värit kalenterin selitteessä; 0.7.5.5: taukopäivät näkyvämmin kalenterissa; 0.7.5.4: muistiinpanot yhteenvedossa; 0.7.5.3: muistiinpanot suoraan tallennettuun treeniin; 0.7.5.2: korjauksia sarjan kirjaukseen ja yöarvoihin; 0.7.5: selkeämpi sarjan kirjaus ja painoehdotuksen valinta (ehdotus, paras 6 viikolta tai pois); 0.7.4.1: ennätyskortit (paras nosto ja arvioitu maksimi nyt); 0.7.4: univaiheet unen napautuksella ja Tilastoihin Uni ja palautuminen",
+        ],
+        # Uusin ensin. Sivulla näkyy kaksi ensimmäistä, loput avattavassa listassa.
+        gievra_news_labels=("Uutta", "Näytä vanhemmat versiot"),
+        gievra_news=[
+            ("0.7.9.1", "saamenkielisten tekstien korjauksia"),
+            ("0.7.9", "Liikuntapaikat-kartta (kuntosalit, kentät, uimapaikat, laavut) sekä Suomen ladut ja reitit, Suomessa myös ilman ladattua karttaa"),
+            ("0.7.8", "lihaskartta viikon kuormasta, kuntosalit ja ulkokuntosalit reittikartalla"),
+            ("0.7.7.3", "selkeä ilmoitus vioittuneesta FitNotes-tiedostosta"),
+            ("0.7.7.2", "turvallisempi FitNotes-tuonti"),
+            ("0.7.7.1", "yli puolenyön jatkuva salitreeni näkyy salipaneelissa Jatka-rivinä"),
+            ("0.7.7", "Seuraava treeni -kortin Aloita aloittaa päivän suoraan, salipaneelin ALOITA UUSI ei sekoita keskeneräiseen treeniin"),
+            ("0.7.6.3", "keston muokkaus ei siirrä matkalla tehdyn treenin aloitusaikaa"),
+            ("0.7.6.2", "matkalla tehdyn treenin aloitusaika pysyy oikeana kellojen siirtoyönä"),
+            ("0.7.6.1", "tauon kuvake isompi kalenterissa"),
+            ("0.7.6", "treeni muistaa aikavyöhykkeen matkoilla, päällekkäinen tauko kysyy ensin"),
+            ("0.7.5.9", "Health Connect -painike oikealla paikallaan"),
+            ("0.7.5.8", "tilastojen kalenteri päivittyy heti"),
+            ("0.7.5.7", "tilastoissa viimeiset 30 päivää"),
+            ("0.7.5.6", "taukojen värit kalenterin selitteessä"),
+            ("0.7.5.5", "taukopäivät näkyvämmin kalenterissa"),
+            ("0.7.5.4", "muistiinpanot yhteenvedossa"),
+            ("0.7.5.3", "muistiinpanot suoraan tallennettuun treeniin"),
+            ("0.7.5.2", "korjauksia sarjan kirjaukseen ja yöarvoihin"),
+            ("0.7.5", "selkeämpi sarjan kirjaus ja painoehdotuksen valinta (ehdotus, paras 6 viikolta tai pois)"),
+            ("0.7.4.1", "ennätyskortit (paras nosto ja arvioitu maksimi nyt)"),
+            ("0.7.4", "univaiheet unen napautuksella ja Tilastoihin Uni ja palautuminen"),
+            ("0.6.9", "valinnaiset Palautuminen- ja Uni-kortit (yösyke, HRV, hengitys, happi, lämpö, uni ja kuormitus omaan tasoon verrattuna vihreänä, keltaisena tai punaisena), kehitys tilastoissa, juoksuvauhdin kehitystavoitteet, hex bar ja liikekohtainen tanko"),
+            ("0.6.8", "uusi ulkoasu alapalkilla, treeni jatkuu taustalla kesken lenkin, kalorit renkaana (aktiiviset ja kokonaiskulutus; kävely vauhdista), vammatila keventää ja korvaa liikkeet; lisäksi tämä tai tuo -liikkeet, jako kuvana, ohjelmapohjat (<code>.gmd</code>) ja tuonti FitNotesista"),
         ],
         gievra_langs="käyttöliittymä suomeksi, englanniksi ja kokeellisesti pohjoissaameksi (konekäännös; vammatilan ohjeet suomeksi tai englanniksi); "
         "liikkeiden nimet "
@@ -129,9 +154,34 @@ T = {
             "pulsbelte via Bluetooth (Polar H10 m.fl.): puls under økta og pausene, pulskurve, pulssoner og kalorier; også pulskurve fra klokka via Health Connect",
             "pausetimer, statistikk (uke–år), rekorder og øvelsesveiledninger med animasjoner; vektlogg",
             "egen utviklingsvisning for løping: tempo, kilometer, rolige turer over tid og rekorder",
-            "nytt i 0.6.8: nytt utseende med fanelinje nederst, økten fortsetter i bakgrunnen midt på turen, kalorier som ring (aktive og totalt; gange ut fra fart), skademodus letter og erstatter øvelser; dessuten dette-eller-det-øvelser, deling som bilde, programmaler (<code>.gmd</code>) og import fra FitNotes",
-            "nytt i 0.6.9: valgfrie kort for restitusjon og søvn (nattpuls, HRV, pust, oksygen, temperatur, søvn og belastning sammenlignet med ditt eget nivå i grønt, gult eller rødt), utvikling i statistikken, mål for løpetempo, hex bar og egen stang per øvelse",
-            "nytt i 0.7.9.1: rettelser i de samiske tekstene; 0.7.9: kart over treningssteder (treningssentre, baner, badeplasser, gapahuker) og skiløyper og turløyper i Finland, der også uten nedlastet kart; 0.7.8: muskelkart over ukens belastning, treningssentre og utendørs treningsparker på rutekartet; 0.7.7.3: tydelig melding om skadde FitNotes-filer; 0.7.7.2: tryggere FitNotes-import; 0.7.7.1: en gymøkt som varer over midnatt vises som Fortsett i gympanelet; 0.7.7: Start på kortet Neste økt starter dagen direkte, START NY i gympanelet blandes ikke inn i en uferdig økt; 0.7.6.3: å endre varigheten flytter ikke lenger starttiden for økter på reise; 0.7.6.2: starttiden for økter på reise blir riktig natten klokka stilles; 0.7.6.1: større pauseikon i kalenderen; 0.7.6: øktene husker tidssonen på reise, overlappende pauser spør først; 0.7.5.9: Health Connect-knappen er på rett plass igjen; 0.7.5.8: kalenderen i statistikken oppdateres med en gang; 0.7.5.7: siste 30 dager i statistikken; 0.7.5.6: pausefarger i kalenderforklaringen; 0.7.5.5: tydeligere pausedager i kalenderen; 0.7.5.4: notater i sammendraget; 0.7.5.3: notater rett i en lagret økt; 0.7.5.2: rettelser i registrering av sett og nattlige verdier; 0.7.5: tydeligere registrering av sett og valg av vektforslag (forslag, beste på 6 uker eller av); 0.7.4.1: rekordkort (beste løft og estimert maks nå); 0.7.4: søvnstadier når du trykker på søvnen, og Søvn og restitusjon i statistikken",
+        ],
+        # Uusin ensin. Sivulla näkyy kaksi ensimmäistä, loput avattavassa listassa.
+        gievra_news_labels=("Nytt", "Vis eldre versjoner"),
+        gievra_news=[
+            ("0.7.9.1", "rettelser i de samiske tekstene"),
+            ("0.7.9", "kart over treningssteder (treningssentre, baner, badeplasser, gapahuker) og skiløyper og turløyper i Finland, der også uten nedlastet kart"),
+            ("0.7.8", "muskelkart over ukens belastning, treningssentre og utendørs treningsparker på rutekartet"),
+            ("0.7.7.3", "tydelig melding om skadde FitNotes-filer"),
+            ("0.7.7.2", "tryggere FitNotes-import"),
+            ("0.7.7.1", "en gymøkt som varer over midnatt vises som Fortsett i gympanelet"),
+            ("0.7.7", "Start på kortet Neste økt starter dagen direkte, START NY i gympanelet blandes ikke inn i en uferdig økt"),
+            ("0.7.6.3", "å endre varigheten flytter ikke lenger starttiden for økter på reise"),
+            ("0.7.6.2", "starttiden for økter på reise blir riktig natten klokka stilles"),
+            ("0.7.6.1", "større pauseikon i kalenderen"),
+            ("0.7.6", "øktene husker tidssonen på reise, overlappende pauser spør først"),
+            ("0.7.5.9", "Health Connect-knappen er på rett plass igjen"),
+            ("0.7.5.8", "kalenderen i statistikken oppdateres med en gang"),
+            ("0.7.5.7", "siste 30 dager i statistikken"),
+            ("0.7.5.6", "pausefarger i kalenderforklaringen"),
+            ("0.7.5.5", "tydeligere pausedager i kalenderen"),
+            ("0.7.5.4", "notater i sammendraget"),
+            ("0.7.5.3", "notater rett i en lagret økt"),
+            ("0.7.5.2", "rettelser i registrering av sett og nattlige verdier"),
+            ("0.7.5", "tydeligere registrering av sett og valg av vektforslag (forslag, beste på 6 uker eller av)"),
+            ("0.7.4.1", "rekordkort (beste løft og estimert maks nå)"),
+            ("0.7.4", "søvnstadier når du trykker på søvnen, og Søvn og restitusjon i statistikken"),
+            ("0.6.9", "valgfrie kort for restitusjon og søvn (nattpuls, HRV, pust, oksygen, temperatur, søvn og belastning sammenlignet med ditt eget nivå i grønt, gult eller rødt), utvikling i statistikken, mål for løpetempo, hex bar og egen stang per øvelse"),
+            ("0.6.8", "nytt utseende med fanelinje nederst, økten fortsetter i bakgrunnen midt på turen, kalorier som ring (aktive og totalt; gange ut fra fart), skademodus letter og erstatter øvelser; dessuten dette-eller-det-øvelser, deling som bilde, programmaler (<code>.gmd</code>) og import fra FitNotes"),
         ],
         gievra_langs="brukergrensesnitt på finsk, engelsk og eksperimentelt på nordsamisk (maskinoversatt; skaderåd på finsk eller engelsk); navn på "
         "øvelser på finsk, engelsk eller begge.",
@@ -213,9 +263,34 @@ T = {
             "pulsaboagán Bluetoothain (Polar H10 ja earát): pulsa hárjehallama ja vuoiŋŋasteami áigge, pulsakurva, pulsaguovllut ja kaloriijat; maiddái diimmu pulsakurva Health Connect bokte",
             "vuoiŋŋasteami áigemihttár, statistihkka (vahkku–jahki), rekordat ja hárjehusaid rávvagat animašuvnnaiguin; rumašdeattu čuovvun",
             "viehkamii iežas ovdánanoaidnu: leaktu, kilomehterat ja rekordat",
-            "ođđa 0.6.8:s: ođđa hápmi vuolleholggain, hárjehallan joatkašuvvá duogážis, kaloriijat gierdun (aktiivvalaš ja oppalaš; vázzin leavttus), roasmmohuvvan geahpida ja lonuha hárjehusaid; maiddái dát dahje dat -hárjehusat, juogadeapmi govvan, prográmmavuođut (<code>.gmd</code>) ja viežžan FitNotes-prográmmas",
-            "ođđa 0.6.9:s: válljejuvvon Vuoiŋŋasteapmi- ja Oađđin-kortat (ijapulsa, HRV, vuoigŋan, oksygena, temperatuvra, oađđin ja noađđi buohtastahttojuvvon iežat dábálaš dássái ruoná, fiskes dahje rukses ivnniin), ovdáneapmi statistihkas, viehkanleavttu ulbmilat, hex bar ja hárjehusa mielde stággu",
-            "ođđa 0.7.9.1:s: sámegiel teavsttaid divvumat; 0.7.9:s: Lihkadanbáikkit-kárta (álšasálet, šiljut, vuojadanbáikkit, lávut) ja Suoma čuoiganláhtut ja johtolagat; 0.7.8:s: vahku noađi deahkkekárta, álšasálet ja olgohárjehallanbáikkit kárttas; 0.7.7.3:s: čielgasut dieđáhus billašuvvan fiilla birra; 0.7.7.2:s: dorvvolašvuođadivvumat; 0.7.7.1:s: divvumat sállahárjehallamii; 0.7.7:s: Boahtte hárjehallan -kortta Álgge álggaha beaivvi dalán; 0.7.6.3:s: áiggi rievdadeapmi ii šat sirdde mátkkis dahkkon hárjehallama álgoáiggi; 0.7.6.2:s: mátkkis dahkkon hárjehallama álgoáigi lea riekta go diibmu rievdá; 0.7.6.1:s: boddu oidno buorebut kaleandaris; 0.7.6:s: hárjehallan muitá áigeavádaga mátkkis; 0.7.5.9:s: Health Connect-boallu lea fas rivttes sajis; 0.7.5.8:s: statistihka kaleandar ođasmuvvá dakkaviđe; 0.7.5.7:s: maŋimuš 30 beaivvi statistihkas; 0.7.5.6:s: boddoivnnit kaleandara čilgehusas; 0.7.5.5:s: boddobeaivvit oidnojit buorebut kaleandaris; 0.7.5.4:s: notáhtat čoahkkáigeasus; 0.7.5.3:s: notáhtat njuolga vurkejuvvon hárjehallamii; 0.7.5.2:s: divvumat ráiddu merkemii ja ijaárvvuide; 0.7.5:s: čielgasut ráiddu merken ja deaddoevttohusa válljen (evttohus, buoremus 6 vahkus dahje ii geavahusas); 0.7.4.1:s: rekordakorttat (buoremus lokten ja árvvoštallon eanemus deaddu dál); 0.7.4: oađđindásit go deaddilat oađđima, ja statistihkkii Oađđin ja vuoiŋŋasteapmi",
+        ],
+        # Uusin ensin. Sivulla näkyy kaksi ensimmäistä, loput avattavassa listassa.
+        gievra_news_labels=("Ođđasat", "Čájet boarráset veršuvnnaid"),
+        gievra_news=[
+            ("0.7.9.1", "sámegiel teavsttaid divvumat"),
+            ("0.7.9", "Lihkadanbáikkit-kárta (álšasálet, šiljut, vuojadanbáikkit, lávut) ja Suoma čuoiganláhtut ja johtolagat"),
+            ("0.7.8", "vahku noađi deahkkekárta, álšasálet ja olgohárjehallanbáikkit kárttas"),
+            ("0.7.7.3", "čielgasut dieđáhus billašuvvan fiilla birra"),
+            ("0.7.7.2", "dorvvolašvuođadivvumat"),
+            ("0.7.7.1", "divvumat sállahárjehallamii"),
+            ("0.7.7", "Boahtte hárjehallan -kortta Álgge álggaha beaivvi dalán"),
+            ("0.7.6.3", "áiggi rievdadeapmi ii šat sirdde mátkkis dahkkon hárjehallama álgoáiggi"),
+            ("0.7.6.2", "mátkkis dahkkon hárjehallama álgoáigi lea riekta go diibmu rievdá"),
+            ("0.7.6.1", "boddu oidno buorebut kaleandaris"),
+            ("0.7.6", "hárjehallan muitá áigeavádaga mátkkis"),
+            ("0.7.5.9", "Health Connect-boallu lea fas rivttes sajis"),
+            ("0.7.5.8", "statistihka kaleandar ođasmuvvá dakkaviđe"),
+            ("0.7.5.7", "maŋimuš 30 beaivvi statistihkas"),
+            ("0.7.5.6", "boddoivnnit kaleandara čilgehusas"),
+            ("0.7.5.5", "boddobeaivvit oidnojit buorebut kaleandaris"),
+            ("0.7.5.4", "notáhtat čoahkkáigeasus"),
+            ("0.7.5.3", "notáhtat njuolga vurkejuvvon hárjehallamii"),
+            ("0.7.5.2", "divvumat ráiddu merkemii ja ijaárvvuide"),
+            ("0.7.5", "čielgasut ráiddu merken ja deaddoevttohusa válljen (evttohus, buoremus 6 vahkus dahje ii geavahusas)"),
+            ("0.7.4.1", "rekordakorttat (buoremus lokten ja árvvoštallon eanemus deaddu dál)"),
+            ("0.7.4", "oađđindásit go deaddilat oađđima, ja statistihkkii Oađđin ja vuoiŋŋasteapmi"),
+            ("0.6.9", "válljejuvvon Vuoiŋŋasteapmi- ja Oađđin-kortat (ijapulsa, HRV, vuoigŋan, oksygena, temperatuvra, oađđin ja noađđi buohtastahttojuvvon iežat dábálaš dássái ruoná, fiskes dahje rukses ivnniin), ovdáneapmi statistihkas, viehkanleavttu ulbmilat, hex bar ja hárjehusa mielde stággu"),
+            ("0.6.8", "ođđa hápmi vuolleholggain, hárjehallan joatkašuvvá duogážis, kaloriijat gierdun (aktiivvalaš ja oppalaš; vázzin leavttus), roasmmohuvvan geahpida ja lonuha hárjehusaid; maiddái dát dahje dat -hárjehusat, juogadeapmi govvan, prográmmavuođut (<code>.gmd</code>) ja viežžan FitNotes-prográmmas"),
         ],
         gievra_langs="geavahanlávdi suomagillii, eŋgelasgillii ja geahččaleapmin davvisámegillii (mašiidnajorgalus; vahátrávvagat suomagillii dahje "
         "eŋgelasgillii); "
@@ -297,9 +372,34 @@ T = {
             "Bluetooth heart rate strap (Polar H10 etc.): heart rate during workouts and rest, a heart rate curve, zones and calories; your watch's heart rate curve via Health Connect too",
             "rest timer, statistics (week to year), records and exercise guides with animations; body weight tracking",
             "a separate progress view for running: pace, distance, easy-run progress and records",
-            "new in 0.6.8: a fresh look with a bottom bar, workouts continue in the background mid-walk, calories as a ring (active and total; walking from speed), injury mode lightens and substitutes exercises; also this-or-that exercises, sharing as an image, program templates (<code>.gmd</code>) and import from FitNotes",
-            "new in 0.6.9: optional Recovery and Sleep cards (night heart rate, HRV, breathing, oxygen, temperature, sleep and training load against your own usual level, in green, yellow or red), progress in statistics, running pace goals, hex bar and a bar per exercise",
-            "new in 0.7.9.1: corrections to the Sámi texts; 0.7.9: a map of places to exercise (gyms, courts, swimming places, lean-tos) plus ski trails and routes in Finland, there even without a downloaded map; 0.7.8: a muscle map of the weekly volume, gyms and outdoor gyms on the route map; 0.7.7.3: a clear message for damaged FitNotes files; 0.7.7.2: safer FitNotes import; 0.7.7.1: a gym workout running past midnight shows as Continue in the gym panel; 0.7.7: Start on the Next workout card starts the day directly, the gym panel's START NEW no longer mixes into an unfinished workout; 0.7.6.3: editing the duration no longer moves the start of a workout done while travelling; 0.7.6.2: start times of workouts done while travelling stay right on clock-change nights; 0.7.6.1: bigger break icon in the calendar; 0.7.6: workouts remember their time zone when you travel, overlapping breaks ask first; 0.7.5.9: the Health Connect button is back in its place; 0.7.5.8: the Stats calendar updates right away; 0.7.5.7: the last 30 days in Stats; 0.7.5.6: break colours in the calendar legend; 0.7.5.5: break days stand out in the calendar; 0.7.5.4: notes in the summary; 0.7.5.3: notes right away in a saved workout; 0.7.5.2: fixes to set logging and night values; 0.7.5: clearer set logging and a choice of weight suggestion (suggestion, best of 6 weeks or off); 0.7.4.1: record cards (best lift and estimated max now); 0.7.4: sleep stages when you tap your sleep, and Sleep and recovery in Stats",
+        ],
+        # Uusin ensin. Sivulla näkyy kaksi ensimmäistä, loput avattavassa listassa.
+        gievra_news_labels=("What's new", "Show older versions"),
+        gievra_news=[
+            ("0.7.9.1", "corrections to the Sámi texts"),
+            ("0.7.9", "a map of places to exercise (gyms, courts, swimming places, lean-tos) plus ski trails and routes in Finland, there even without a downloaded map"),
+            ("0.7.8", "a muscle map of the weekly volume, gyms and outdoor gyms on the route map"),
+            ("0.7.7.3", "a clear message for damaged FitNotes files"),
+            ("0.7.7.2", "safer FitNotes import"),
+            ("0.7.7.1", "a gym workout running past midnight shows as Continue in the gym panel"),
+            ("0.7.7", "Start on the Next workout card starts the day directly, the gym panel's START NEW no longer mixes into an unfinished workout"),
+            ("0.7.6.3", "editing the duration no longer moves the start of a workout done while travelling"),
+            ("0.7.6.2", "start times of workouts done while travelling stay right on clock-change nights"),
+            ("0.7.6.1", "bigger break icon in the calendar"),
+            ("0.7.6", "workouts remember their time zone when you travel, overlapping breaks ask first"),
+            ("0.7.5.9", "the Health Connect button is back in its place"),
+            ("0.7.5.8", "the Stats calendar updates right away"),
+            ("0.7.5.7", "the last 30 days in Stats"),
+            ("0.7.5.6", "break colours in the calendar legend"),
+            ("0.7.5.5", "break days stand out in the calendar"),
+            ("0.7.5.4", "notes in the summary"),
+            ("0.7.5.3", "notes right away in a saved workout"),
+            ("0.7.5.2", "fixes to set logging and night values"),
+            ("0.7.5", "clearer set logging and a choice of weight suggestion (suggestion, best of 6 weeks or off)"),
+            ("0.7.4.1", "record cards (best lift and estimated max now)"),
+            ("0.7.4", "sleep stages when you tap your sleep, and Sleep and recovery in Stats"),
+            ("0.6.9", "optional Recovery and Sleep cards (night heart rate, HRV, breathing, oxygen, temperature, sleep and training load against your own usual level, in green, yellow or red), progress in statistics, running pace goals, hex bar and a bar per exercise"),
+            ("0.6.8", "a fresh look with a bottom bar, workouts continue in the background mid-walk, calories as a ring (active and total; walking from speed), injury mode lightens and substitutes exercises; also this-or-that exercises, sharing as an image, program templates (<code>.gmd</code>) and import from FitNotes"),
         ],
         gievra_langs="user interface in Finnish, English and, experimentally, North Sámi (machine translated; injury guidance in Finnish or English); exercise "
         "names in Finnish, English or both.",
@@ -384,6 +484,20 @@ def link(href, text, cls):
     return f'<a class="btn {cls}" href="{href}">{text}</a>'
 
 
+def news(t, key, shown=2):
+    """Versiouutiset: uusimmat näkyvissä, vanhemmat <details>-listassa."""
+    items = t.get(key + "_news")
+    if not items:
+        return ""
+    title, older = t[key + "_news_labels"]
+    lis = [f"          <li><b>{v}</b> {x}</li>" for v, x in items]
+    out = f'\n        <div class="news">\n        <h4>{title}</h4>\n        <ul>\n' + "\n".join(lis[:shown]) + "\n        </ul>"
+    if lis[shown:]:
+        out += (f"\n        <details><summary>{older}</summary>\n        <ul>\n" + "\n".join(lis[shown:])
+                + "\n        </ul>\n        </details>")
+    return out + "\n        </div>"
+
+
 def app(t, key, icon, alt, status_cls, links):
     feats = "\n".join(f"          <li>{f}</li>" for f in t[key + "_feats"])
     btns = "\n          ".join(link(h, txt, "primary" if i == 0 else "secondary")
@@ -398,7 +512,7 @@ def app(t, key, icon, alt, status_cls, links):
         <p>{t[key + '_desc']}</p>
         <ul>
 {feats}
-        </ul>
+        </ul>{news(t, key)}
         <p class="langs"><b>{t['langs_label']}:</b> {t[key + '_langs']}</p>
         <div class="links">
           {btns}
@@ -508,6 +622,12 @@ h2{font-size:26px;margin:0 0 14px}
 @media (prefers-color-scheme:dark){.status.new{color:#5fd38a}.status.hold{color:var(--yellow)}.status.demo{color:#8fb0ff}}
 .app ul{margin:6px 0 10px;padding-left:20px}
 .app li{margin:3px 0}
+.app .news{margin:0 0 12px}
+.app h4{margin:12px 0 0;font-size:16px}
+.app summary{display:inline-block;cursor:pointer;font-size:14px;font-weight:700;padding:6px 14px;border:2px solid var(--line);border-radius:99px}
+.app summary::before{content:"▸ "}
+.app details[open] summary::before{content:"▾ "}
+.app summary::-webkit-details-marker{display:none}
 .app .langs{margin:0 0 12px;font-size:15px}
 .links{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-block;padding:10px 16px;border-radius:12px;text-decoration:none;font-weight:700;font-size:15px}
