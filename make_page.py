@@ -49,6 +49,7 @@ T = {
         # Uusin ensin. Sivulla näkyy kaksi ensimmäistä, loput avattavassa listassa.
         gievra_news_labels=("Uutta", "Näytä vanhemmat versiot"),
         gievra_news=[
+            ("0.7.9.2", "liikkeiden nimet, liikevinkit ja vammatilan ohjeet pohjoissaameksi"),
             ("0.7.9.1", "saamenkielisten tekstien korjauksia"),
             ("0.7.9", "Liikuntapaikat-kartta (kuntosalit, kentät, uimapaikat, laavut) sekä Suomen ladut ja reitit, Suomessa myös ilman ladattua karttaa"),
             ("0.7.8", "lihaskartta viikon kuormasta, kuntosalit ja ulkokuntosalit reittikartalla"),
@@ -74,9 +75,9 @@ T = {
             ("0.6.9", "valinnaiset Palautuminen- ja Uni-kortit (yösyke, HRV, hengitys, happi, lämpö, uni ja kuormitus omaan tasoon verrattuna vihreänä, keltaisena tai punaisena), kehitys tilastoissa, juoksuvauhdin kehitystavoitteet, hex bar ja liikekohtainen tanko"),
             ("0.6.8", "uusi ulkoasu alapalkilla, treeni jatkuu taustalla kesken lenkin, kalorit renkaana (aktiiviset ja kokonaiskulutus; kävely vauhdista), vammatila keventää ja korvaa liikkeet; lisäksi tämä tai tuo -liikkeet, jako kuvana, ohjelmapohjat (<code>.gmd</code>) ja tuonti FitNotesista"),
         ],
-        gievra_langs="käyttöliittymä suomeksi, englanniksi ja kokeellisesti pohjoissaameksi (konekäännös; vammatilan ohjeet suomeksi tai englanniksi); "
+        gievra_langs="käyttöliittymä suomeksi, englanniksi ja kokeellisesti pohjoissaameksi (tarkistettu vain kielityökaluilla); "
         "liikkeiden nimet "
-        "suomeksi, englanniksi tai molemmilla.",
+        "suomeksi, englanniksi, molemmilla tai saameksi.",
         gievra_links=["Kotisivu", "Kokeile selaimessa", "Lataa Androidille", "Lähdekoodi", "🗺️ Lataa offline-kartat"],
         satni_what="Pohjoissaame–suomi–norja-sanakirja ja taivutin · Linux, Windows, Android ja selain",
         satni_status="Julkaistu · Google Play ja GitHub · 1.6.4",
@@ -158,6 +159,7 @@ T = {
         # Uusin ensin. Sivulla näkyy kaksi ensimmäistä, loput avattavassa listassa.
         gievra_news_labels=("Nytt", "Vis eldre versjoner"),
         gievra_news=[
+            ("0.7.9.2", "navn på øvelser, tips til øvelser og skaderåd på nordsamisk"),
             ("0.7.9.1", "rettelser i de samiske tekstene"),
             ("0.7.9", "kart over treningssteder (treningssentre, baner, badeplasser, gapahuker) og skiløyper og turløyper i Finland, der også uten nedlastet kart"),
             ("0.7.8", "muskelkart over ukens belastning, treningssentre og utendørs treningsparker på rutekartet"),
@@ -183,8 +185,8 @@ T = {
             ("0.6.9", "valgfrie kort for restitusjon og søvn (nattpuls, HRV, pust, oksygen, temperatur, søvn og belastning sammenlignet med ditt eget nivå i grønt, gult eller rødt), utvikling i statistikken, mål for løpetempo, hex bar og egen stang per øvelse"),
             ("0.6.8", "nytt utseende med fanelinje nederst, økten fortsetter i bakgrunnen midt på turen, kalorier som ring (aktive og totalt; gange ut fra fart), skademodus letter og erstatter øvelser; dessuten dette-eller-det-øvelser, deling som bilde, programmaler (<code>.gmd</code>) og import fra FitNotes"),
         ],
-        gievra_langs="brukergrensesnitt på finsk, engelsk og eksperimentelt på nordsamisk (maskinoversatt; skaderåd på finsk eller engelsk); navn på "
-        "øvelser på finsk, engelsk eller begge.",
+        gievra_langs="brukergrensesnitt på finsk, engelsk og eksperimentelt på nordsamisk (bare kontrollert med språkverktøy); navn på "
+        "øvelser på finsk, engelsk, begge eller nordsamisk.",
         gievra_links=["Hjemmeside", "Prøv i nettleseren", "Last ned for Android", "Kildekode", "🗺️ Last ned offline-kart"],
         satni_what="Nordsamisk–finsk–norsk ordbok og bøyingsverktøy · Linux, Windows, Android og nettleser",
         satni_status="Utgitt · Google Play og GitHub · 1.6.4",
@@ -267,6 +269,7 @@ T = {
         # Uusin ensin. Sivulla näkyy kaksi ensimmäistä, loput avattavassa listassa.
         gievra_news_labels=("Ođđasat", "Čájet boarráset veršuvnnaid"),
         gievra_news=[
+            ("0.7.9.2", "hárjehusaid namat, hárjehusaid rávvagat ja vahátrávvagat davvisámegillii"),
             ("0.7.9.1", "sámegiel teavsttaid divvumat"),
             ("0.7.9", "Lihkadanbáikkit-kárta (álšasálet, šiljut, vuojadanbáikkit, lávut) ja Suoma čuoiganláhtut ja johtolagat"),
             ("0.7.8", "vahku noađi deahkkekárta, álšasálet ja olgohárjehallanbáikkit kárttas"),
@@ -292,9 +295,8 @@ T = {
             ("0.6.9", "válljejuvvon Vuoiŋŋasteapmi- ja Oađđin-kortat (ijapulsa, HRV, vuoigŋan, oksygena, temperatuvra, oađđin ja noađđi buohtastahttojuvvon iežat dábálaš dássái ruoná, fiskes dahje rukses ivnniin), ovdáneapmi statistihkas, viehkanleavttu ulbmilat, hex bar ja hárjehusa mielde stággu"),
             ("0.6.8", "ođđa hápmi vuolleholggain, hárjehallan joatkašuvvá duogážis, kaloriijat gierdun (aktiivvalaš ja oppalaš; vázzin leavttus), roasmmohuvvan geahpida ja lonuha hárjehusaid; maiddái dát dahje dat -hárjehusat, juogadeapmi govvan, prográmmavuođut (<code>.gmd</code>) ja viežžan FitNotes-prográmmas"),
         ],
-        gievra_langs="geavahanlávdi suomagillii, eŋgelasgillii ja geahččaleapmin davvisámegillii (mašiidnajorgalus; vahátrávvagat suomagillii dahje "
-        "eŋgelasgillii); "
-        "hárjehusaid namat suomagillii, eŋgelasgillii dahje goappašagain.",
+        gievra_langs="geavahanlávdi suomagillii, eŋgelasgillii ja geahččaleapmin davvisámegillii (dárkkistuvvon dušše giellaprográmmaiguin); "
+        "hárjehusaid namat suomagillii, eŋgelasgillii, goappašagain dahje sámegillii.",
         gievra_links=["Ruoktosiidu", "Geahččal neahttalohkkis", "Viečča Androidii", "Gáldokoda", "🗺️ Viečča kárttaid fierpmehis geavahussii"],
         satni_what="Davvisámegiel sátnegirji suomagillii ja dárogillii, sojahanreaidu · Linux, Windows, Android ja neahttalohkki",
         satni_status="Almmuhuvvon · Google Play ja GitHub · 1.6.4",
@@ -376,6 +378,7 @@ T = {
         # Uusin ensin. Sivulla näkyy kaksi ensimmäistä, loput avattavassa listassa.
         gievra_news_labels=("What's new", "Show older versions"),
         gievra_news=[
+            ("0.7.9.2", "exercise names, exercise tips and injury guidance in North Sámi"),
             ("0.7.9.1", "corrections to the Sámi texts"),
             ("0.7.9", "a map of places to exercise (gyms, courts, swimming places, lean-tos) plus ski trails and routes in Finland, there even without a downloaded map"),
             ("0.7.8", "a muscle map of the weekly volume, gyms and outdoor gyms on the route map"),
@@ -401,8 +404,8 @@ T = {
             ("0.6.9", "optional Recovery and Sleep cards (night heart rate, HRV, breathing, oxygen, temperature, sleep and training load against your own usual level, in green, yellow or red), progress in statistics, running pace goals, hex bar and a bar per exercise"),
             ("0.6.8", "a fresh look with a bottom bar, workouts continue in the background mid-walk, calories as a ring (active and total; walking from speed), injury mode lightens and substitutes exercises; also this-or-that exercises, sharing as an image, program templates (<code>.gmd</code>) and import from FitNotes"),
         ],
-        gievra_langs="user interface in Finnish, English and, experimentally, North Sámi (machine translated; injury guidance in Finnish or English); exercise "
-        "names in Finnish, English or both.",
+        gievra_langs="user interface in Finnish, English and, experimentally, North Sámi (checked only with language tools); exercise "
+        "names in Finnish, English, both or Sámi.",
         gievra_links=["Home page", "Try in your browser", "Download for Android", "Source code", "🗺️ Download offline maps"],
         satni_what="North Sámi–Finnish–Norwegian dictionary and inflection tool · Linux, Windows, Android and browser",
         satni_status="Released · Google Play and GitHub · 1.6.4",
