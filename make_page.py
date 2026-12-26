@@ -29,6 +29,9 @@ T = {
         note="🛠️ Sovellukset ovat kehityksessä: ominaisuudet, ulkoasu ja tiedostomuodot voivat vielä muuttua. "
         "Palaute auttaa päättämään, mihin keskitytään.",
         apps="Sovellukset",
+        partner=("Sátnemátki etsii yhteistyökumppania",
+                 "Oletko opettaja, kielipesän työntekijä, vanhempi tai saamen kielen osaaja? Auta kehittämään peliä oikeaan suuntaan.",
+                 "Ota yhteyttä"),
         langs_label="Kielet",
         gievra_what="Treenipäiväkirja salille ja kuntoiluun · Android ja selain",
         gievra_status="Juuri julkaistu · päivittyy usein",
@@ -110,6 +113,9 @@ T = {
         note="🛠️ Appene er under utvikling: funksjoner, utseende og filformater kan fortsatt endres. "
         "Tilbakemeldinger hjelper meg å velge hva jeg skal prioritere.",
         apps="Apper",
+        partner=("Sátnemátki søker samarbeidspartner",
+                 "Er du lærer, ansatt i et språkreir, forelder eller god i samisk? Hjelp til med å utvikle spillet i riktig retning.",
+                 "Ta kontakt"),
         langs_label="Språk",
         gievra_what="Treningsdagbok for styrketrening og mosjon · Android og nettleser",
         gievra_status="Nettopp lansert · oppdateres ofte",
@@ -190,6 +196,9 @@ T = {
         note="🛠️ Prográmmat leat ain ovdánahttimis: doaimmat, hápmi ja fiilahámit sáhttet vel rievdat. "
         "Máhcahat veahkeha mearridit, maid galgá vuoruhit.",
         apps="Prográmmat",
+        partner=("Sátnemátki ohcá ovttasbargoguoimmi",
+                 "Leatgo oahpaheaddji, giellabeasi bargi, váhnen dahje sámegielat? Veahket ovddidit spealu rivttes guvlui.",
+                 "Váldde oktavuođa"),
         langs_label="Gielat",
         gievra_what="Hárjehallanbeaivegirji sállii ja lihkadeapmái · Android ja neahttalohkki",
         gievra_status="Aitto almmuhuvvon · ođasmuvvá dávjá",
@@ -272,6 +281,9 @@ T = {
         note="🛠️ The apps are under development: features, look and file formats may still change. "
         "Feedback helps decide what to focus on.",
         apps="Apps",
+        partner=("Sátnemátki is looking for a partner",
+                 "Are you a teacher, language nest worker, parent or Sámi speaker? Help steer the game in the right direction.",
+                 "Get in touch"),
         langs_label="Languages",
         gievra_what="Training log for the gym and fitness · Android and browser",
         gievra_status="Just released · updated often",
@@ -395,6 +407,16 @@ def app(t, key, icon, alt, status_cls, links):
     </article>"""
 
 
+def partner(t):
+    title, text, button = t["partner"]
+    href = "mailto:satni@somby.fi?subject=S%C3%A1tnem%C3%A1tki"
+    return f"""  <aside class="partner">
+    <img src="img/boazu.png" width="151" height="116" alt="">
+    <div><h3>{title}</h3><p>{text}</p></div>
+    <a class="btn" href="{href}">{button}</a>
+  </aside>"""
+
+
 def block(code, t):
     chips = "".join(f"<li>{c}</li>" for c in t["chips"])
     free = "\n".join(f'    <div class="card"><h3>{h}</h3><p>{p}</p></div>' for h, p in t["free"])
@@ -423,6 +445,7 @@ def block(code, t):
 {app(t, 'mat', 'img/satnematki.png', t['icon_alt'][2], 'demo', [
         'https://sombyduodji.github.io/satnematki/', 'https://github.com/sombyduodji/satnematki'])}
   </div>
+{partner(t)}
 </section>
 
 <section>
@@ -491,6 +514,12 @@ h2{font-size:26px;margin:0 0 14px}
 .btn.primary{background:var(--red);color:#fff}
 .btn.secondary{border:2px solid var(--line);color:var(--text)}
 code{background:var(--line);padding:1px 6px;border-radius:6px}
+.partner{display:grid;grid-template-columns:96px 1fr auto;gap:18px;align-items:center;margin-top:18px;padding:16px 20px;border-radius:18px;background:#10271f;color:#eef4ea}
+.partner img{width:96px;height:auto}
+.partner h3{margin:0;font-size:19px}
+.partner p{margin:4px 0 0;color:#c9dccb}
+.partner .btn{background:#f7c919;color:#1c1a08;text-align:center}
+@media (max-width:620px){.partner{grid-template-columns:72px 1fr}.partner img{width:72px}.partner .btn{grid-column:1/-1}}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
 .card h3{margin:0 0 6px;font-size:18px}
