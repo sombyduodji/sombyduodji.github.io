@@ -197,7 +197,7 @@ T = {
         "Máhcahat veahkeha mearridit, maid galgá vuoruhit.",
         apps="Prográmmat",
         partner=("Sátnemátki ohcá ovttasbargoguoimmi",
-                 "Leatgo oahpaheaddji, giellabeasi bargi, váhnen dahje sámegielat? Veahket ovddidit spealu rivttes guvlui.",
+                 "Leatgo oahpaheaddji, giellabeassebargi, váhnen dahje sámegielat olmmoš? Veahket mu ovddidit spealu rivttes guvlui.",
                  "Váldde oktavuođa"),
         langs_label="Gielat",
         gievra_what="Hárjehallanbeaivegirji sállii ja lihkadeapmái · Android ja neahttalohkki",
