@@ -49,6 +49,7 @@ T = {
         # Uusin ensin. Sivulla näkyy kaksi ensimmäistä, loput avattavassa listassa.
         gievra_news_labels=("Uutta", "Näytä vanhemmat versiot"),
         gievra_news=[
+            ("0.7.9.3", "lääkäriohjeet kaikilla kielillä, sijainti pois Androidin varmuuskopiosta ja korjauksia"),
             ("0.7.9.2", "liikkeiden nimet, liikevinkit ja vammatilan ohjeet pohjoissaameksi"),
             ("0.7.9.1", "saamenkielisten tekstien korjauksia"),
             ("0.7.9", "Liikuntapaikat-kartta (kuntosalit, kentät, uimapaikat, laavut) sekä Suomen ladut ja reitit, Suomessa myös ilman ladattua karttaa"),
@@ -159,6 +160,7 @@ T = {
         # Uusin ensin. Sivulla näkyy kaksi ensimmäistä, loput avattavassa listassa.
         gievra_news_labels=("Nytt", "Vis eldre versjoner"),
         gievra_news=[
+            ("0.7.9.3", "råd om når du bør til lege på alle språk, posisjonen er ikke lenger med i Androids sikkerhetskopi, og rettelser"),
             ("0.7.9.2", "navn på øvelser, tips til øvelser og skaderåd på nordsamisk"),
             ("0.7.9.1", "rettelser i de samiske tekstene"),
             ("0.7.9", "kart over treningssteder (treningssentre, baner, badeplasser, gapahuker) og skiløyper og turløyper i Finland, der også uten nedlastet kart"),
@@ -269,6 +271,7 @@ T = {
         # Uusin ensin. Sivulla näkyy kaksi ensimmäistä, loput avattavassa listassa.
         gievra_news_labels=("Ođđasat", "Čájet boarráset veršuvnnaid"),
         gievra_news=[
+            ("0.7.9.3", "vahátrávvagiid ja kárttaid divvumat"),
             ("0.7.9.2", "hárjehusaid namat, hárjehusaid rávvagat ja vahátrávvagat davvisámegillii"),
             ("0.7.9.1", "sámegiel teavsttaid divvumat"),
             ("0.7.9", "Lihkadanbáikkit-kárta (álšasálet, šiljut, vuojadanbáikkit, lávut) ja Suoma čuoiganláhtut ja johtolagat"),
@@ -378,6 +381,7 @@ T = {
         # Uusin ensin. Sivulla näkyy kaksi ensimmäistä, loput avattavassa listassa.
         gievra_news_labels=("What's new", "Show older versions"),
         gievra_news=[
+            ("0.7.9.3", "advice on when to see a doctor in every language, location kept out of Android's backup, and fixes"),
             ("0.7.9.2", "exercise names, exercise tips and injury guidance in North Sámi"),
             ("0.7.9.1", "corrections to the Sámi texts"),
             ("0.7.9", "a map of places to exercise (gyms, courts, swimming places, lean-tos) plus ski trails and routes in Finland, there even without a downloaded map"),
