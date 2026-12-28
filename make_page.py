@@ -49,6 +49,7 @@ T = {
         # Uusin ensin. Sivulla näkyy kaksi ensimmäistä, loput avattavassa listassa.
         gievra_news_labels=("Uutta", "Näytä vanhemmat versiot"),
         gievra_news=[
+            ("0.7.9.5", "korjaus: Health Connectista lisätyn kävelyn askeleet näkyvät etusivulla heti"),
             ("0.7.9.4", "sykevyön tiedot voi palauttaa, vaikka niitä on muutettu, ja korjauksia"),
             ("0.7.9.3", "lääkäriohjeet kaikilla kielillä, sijainti pois Androidin varmuuskopiosta ja korjauksia"),
             ("0.7.9.2", "liikkeiden nimet, liikevinkit ja vammatilan ohjeet pohjoissaameksi"),
@@ -161,6 +162,7 @@ T = {
         # Uusin ensin. Sivulla näkyy kaksi ensimmäistä, loput avattavassa listassa.
         gievra_news_labels=("Nytt", "Vis eldre versjoner"),
         gievra_news=[
+            ("0.7.9.5", "rettelse: skritt fra en gåtur lagt til fra Health Connect vises på startsiden med en gang"),
             ("0.7.9.4", "data fra pulsbeltet kan gjenopprettes selv om de er endret, og rettelser"),
             ("0.7.9.3", "råd om når du bør til lege på alle språk, posisjonen er ikke lenger med i Androids sikkerhetskopi, og rettelser"),
             ("0.7.9.2", "navn på øvelser, tips til øvelser og skaderåd på nordsamisk"),
@@ -273,6 +275,7 @@ T = {
         # Uusin ensin. Sivulla näkyy kaksi ensimmäistä, loput avattavassa listassa.
         gievra_news_labels=("Ođđasat", "Čájet boarráset veršuvnnaid"),
         gievra_news=[
+            ("0.7.9.5", "divvun: lávkkit ođasmuvvet dalán go lasihat vázzima Health Connectas"),
             ("0.7.9.4", "pulsaboahkána dieđuid sáhttá máhcahit vaikke daid lea rievdadan, ja divvumat"),
             ("0.7.9.3", "vahátrávvagiid ja kárttaid divvumat"),
             ("0.7.9.2", "hárjehusaid namat, hárjehusaid rávvagat ja vahátrávvagat davvisámegillii"),
@@ -384,6 +387,7 @@ T = {
         # Uusin ensin. Sivulla näkyy kaksi ensimmäistä, loput avattavassa listassa.
         gievra_news_labels=("What's new", "Show older versions"),
         gievra_news=[
+            ("0.7.9.5", "fix: steps from a walk added from Health Connect show on the home page right away"),
             ("0.7.9.4", "heart rate strap data can be restored after you change it, and fixes"),
             ("0.7.9.3", "advice on when to see a doctor in every language, location kept out of Android's backup, and fixes"),
             ("0.7.9.2", "exercise names, exercise tips and injury guidance in North Sámi"),
