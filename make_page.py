@@ -49,6 +49,7 @@ T = {
         # Uusin ensin. Sivulla näkyy kaksi ensimmäistä, loput avattavassa listassa.
         gievra_news_labels=("Uutta", "Näytä vanhemmat versiot"),
         gievra_news=[
+            ("0.7.9.6", "korjaus: tuodun kävelyn askeleet lasketaan päivään, vaikka korjaat sen sykettä käsin"),
             ("0.7.9.5", "korjaus: Health Connectista lisätyn kävelyn askeleet näkyvät etusivulla heti"),
             ("0.7.9.4", "sykevyön tiedot voi palauttaa, vaikka niitä on muutettu, ja korjauksia"),
             ("0.7.9.3", "lääkäriohjeet kaikilla kielillä, sijainti pois Androidin varmuuskopiosta ja korjauksia"),
